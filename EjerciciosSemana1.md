@@ -1,4 +1,5 @@
-### **Ejercicio semana 1**
-# **Diagramas de flujo**
-![image](https://github.com/user-attachments/assets/365cfdbb-c8d0-4873-a225-b17640d77563)
+# **Ejercicio semana 1**
+### **Diagramas de flujo**
+![diagrama de flujos](https://github.com/user-attachments/assets/a13aba28-6347-49bb-a359-61fc9e9d2a1a)
+
 
