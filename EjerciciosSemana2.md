@@ -1,3 +1,3 @@
 # EjerciciosSemana2
 ### DiagramaDeFlujos
-![diagrama de flujos](https://github.com/user-attachments/assets/a5c81540-5376-415f-99e0-4b70f1043149)
+![diagrama de flujos 2](https://github.com/user-attachments/assets/e5027827-0b13-4ca0-9e43-8b1b994b6bb4)
